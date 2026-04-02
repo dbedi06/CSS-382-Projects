@@ -1,0 +1,3572 @@
+[
+  {
+    "id": "1",
+    "name": "Black Beans Pasta",
+    "description": "Pasta with black beans and fresh veggies.",
+    "prepTime": 7,
+    "cookTime": 45,
+    "servings": 4,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Salmon Fillet",
+        "quantity": 1.05,
+        "unit": "lb",
+        "allergen": "fish",
+        "alternatives": [
+          "Tofu",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Almonds",
+        "quantity": 0.5,
+        "unit": "cup",
+        "allergen": "nuts",
+        "alternatives": [
+          "Pumpkin seeds"
+        ]
+      },
+      {
+        "name": "Chicken Breast",
+        "quantity": 1,
+        "unit": "lb",
+        "allergen": "none",
+        "alternatives": [
+          "Tofu",
+          "Tempeh"
+        ]
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "cloves",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": 1.4,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Onion",
+        "quantity": 1.25,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      }
+    ],
+    "instructions": [
+      "1. Prepare the black beans and vegetables.",
+      "2. Cook black beans as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Salmon Pasta",
+    "description": "Pasta with salmon and fresh veggies.",
+    "prepTime": 6,
+    "cookTime": 33,
+    "servings": 2,
+    "tags": [
+      "contains meat"
+    ],
+    "ingredients": [
+      {
+        "name": "Chicken Breast",
+        "quantity": 1,
+        "unit": "lb",
+        "allergen": "none",
+        "alternatives": [
+          "Tofu",
+          "Tempeh"
+        ]
+      },
+      {
+        "name": "Salmon Fillet",
+        "quantity": 1,
+        "unit": "lb",
+        "allergen": "fish",
+        "alternatives": [
+          "Tofu",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "soy",
+        "alternatives": [
+          "Tamari",
+          "Coconut aminos"
+        ]
+      },
+      {
+        "name": "Onion",
+        "quantity": 1.39,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Egg",
+        "quantity": 2.02,
+        "unit": "large",
+        "allergen": "eggs",
+        "alternatives": [
+          "Flax egg"
+        ]
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 1.53,
+        "unit": "cups",
+        "allergen": "none",
+        "alternatives": [
+          "Butternut squash"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the salmon and vegetables.",
+      "2. Cook salmon as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Eggplant Stew",
+    "description": "Stew with eggplant and fresh veggies.",
+    "prepTime": 19,
+    "cookTime": 10,
+    "servings": 3,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Almonds",
+        "quantity": 0.5,
+        "unit": "cup",
+        "allergen": "nuts",
+        "alternatives": [
+          "Pumpkin seeds"
+        ]
+      },
+      {
+        "name": "Chicken Breast",
+        "quantity": 1,
+        "unit": "lb",
+        "allergen": "none",
+        "alternatives": [
+          "Tofu",
+          "Tempeh"
+        ]
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "none",
+        "alternatives": [
+          "Canola oil"
+        ]
+      },
+      {
+        "name": "Coconut milk",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Soy milk"
+        ]
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3.66,
+        "unit": "cloves",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "soy",
+        "alternatives": [
+          "Tamari",
+          "Coconut aminos"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the eggplant and vegetables.",
+      "2. Cook eggplant as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Beef Pasta",
+    "description": "Pasta with beef and fresh veggies.",
+    "prepTime": 19,
+    "cookTime": 18,
+    "servings": 2,
+    "tags": [
+      "contains meat"
+    ],
+    "ingredients": [
+      {
+        "name": "Soy sauce",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "soy",
+        "alternatives": [
+          "Tamari",
+          "Coconut aminos"
+        ]
+      },
+      {
+        "name": "Salmon Fillet",
+        "quantity": 1.21,
+        "unit": "lb",
+        "allergen": "fish",
+        "alternatives": [
+          "Tofu",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Chicken Breast",
+        "quantity": 1,
+        "unit": "lb",
+        "allergen": "none",
+        "alternatives": [
+          "Tofu",
+          "Tempeh"
+        ]
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Flour",
+        "quantity": 1.26,
+        "unit": "cup",
+        "allergen": "gluten",
+        "alternatives": [
+          "Gluten-free flour"
+        ]
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 2,
+        "unit": "cups",
+        "allergen": "none",
+        "alternatives": [
+          "Butternut squash"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the beef and vegetables.",
+      "2. Cook beef as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Mushrooms Bowl",
+    "description": "Bowl with mushrooms and fresh veggies.",
+    "prepTime": 7,
+    "cookTime": 45,
+    "servings": 4,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Coconut milk",
+        "quantity": 0.97,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Soy milk"
+        ]
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 2,
+        "unit": "cups",
+        "allergen": "none",
+        "alternatives": [
+          "Butternut squash"
+        ]
+      },
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "dairy",
+        "alternatives": [
+          "Almond milk",
+          "Oat milk"
+        ]
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Almonds",
+        "quantity": 0.5,
+        "unit": "cup",
+        "allergen": "nuts",
+        "alternatives": [
+          "Pumpkin seeds"
+        ]
+      },
+      {
+        "name": "Basil",
+        "quantity": 0.25,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": []
+      }
+    ],
+    "instructions": [
+      "1. Prepare the mushrooms and vegetables.",
+      "2. Cook mushrooms as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Sweet Potato Stew",
+    "description": "Stew with sweet potato and fresh veggies.",
+    "prepTime": 7,
+    "cookTime": 31,
+    "servings": 3,
+    "tags": [
+      "easy"
+    ],
+    "ingredients": [
+      {
+        "name": "Quinoa",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Brown rice",
+          "Couscous"
+        ]
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 2,
+        "unit": "cups",
+        "allergen": "none",
+        "alternatives": [
+          "Butternut squash"
+        ]
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": 1.75,
+        "unit": "tbsp",
+        "allergen": "soy",
+        "alternatives": [
+          "Tamari",
+          "Coconut aminos"
+        ]
+      },
+      {
+        "name": "Chicken Breast",
+        "quantity": 0.72,
+        "unit": "lb",
+        "allergen": "none",
+        "alternatives": [
+          "Tofu",
+          "Tempeh"
+        ]
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      }
+    ],
+    "instructions": [
+      "1. Prepare the sweet potato and vegetables.",
+      "2. Cook sweet potato as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Pumpkin Stew",
+    "description": "Stew with pumpkin and fresh veggies.",
+    "prepTime": 14,
+    "cookTime": 36,
+    "servings": 6,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Chicken Breast",
+        "quantity": 1.35,
+        "unit": "lb",
+        "allergen": "none",
+        "alternatives": [
+          "Tofu",
+          "Tempeh"
+        ]
+      },
+      {
+        "name": "Flour",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "gluten",
+        "alternatives": [
+          "Gluten-free flour"
+        ]
+      },
+      {
+        "name": "Butter",
+        "quantity": 1,
+        "unit": "tbsp",
+        "allergen": "dairy",
+        "alternatives": [
+          "Vegan butter"
+        ]
+      },
+      {
+        "name": "Black Beans",
+        "quantity": 0.89,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Kidney beans",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Salmon Fillet",
+        "quantity": 1,
+        "unit": "lb",
+        "allergen": "fish",
+        "alternatives": [
+          "Tofu",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Shrimp",
+        "quantity": 1,
+        "unit": "lb",
+        "allergen": "shellfish",
+        "alternatives": [
+          "Mushrooms"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the pumpkin and vegetables.",
+      "2. Cook pumpkin as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "8",
+    "name": "Mushrooms Pasta",
+    "description": "Pasta with mushrooms and fresh veggies.",
+    "prepTime": 9,
+    "cookTime": 37,
+    "servings": 4,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Salmon Fillet",
+        "quantity": 1,
+        "unit": "lb",
+        "allergen": "fish",
+        "alternatives": [
+          "Tofu",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Onion",
+        "quantity": 1.06,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "dairy",
+        "alternatives": [
+          "Almond milk",
+          "Oat milk"
+        ]
+      },
+      {
+        "name": "Butter",
+        "quantity": 1,
+        "unit": "tbsp",
+        "allergen": "dairy",
+        "alternatives": [
+          "Vegan butter"
+        ]
+      },
+      {
+        "name": "Coconut milk",
+        "quantity": 1.07,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Soy milk"
+        ]
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "soy",
+        "alternatives": [
+          "Tamari",
+          "Coconut aminos"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the mushrooms and vegetables.",
+      "2. Cook mushrooms as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "9",
+    "name": "Mushrooms Burger",
+    "description": "Burger with mushrooms and fresh veggies.",
+    "prepTime": 12,
+    "cookTime": 35,
+    "servings": 3,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Black Beans",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Kidney beans",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "soy",
+        "alternatives": [
+          "Tamari",
+          "Coconut aminos"
+        ]
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Brown rice",
+          "Couscous"
+        ]
+      },
+      {
+        "name": "Almonds",
+        "quantity": 0.5,
+        "unit": "cup",
+        "allergen": "nuts",
+        "alternatives": [
+          "Pumpkin seeds"
+        ]
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": 1.21,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Egg",
+        "quantity": 1.59,
+        "unit": "large",
+        "allergen": "eggs",
+        "alternatives": [
+          "Flax egg"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the mushrooms and vegetables.",
+      "2. Cook mushrooms as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Beef Burger",
+    "description": "Burger with beef and fresh veggies.",
+    "prepTime": 15,
+    "cookTime": 27,
+    "servings": 2,
+    "tags": [
+      "contains meat"
+    ],
+    "ingredients": [
+      {
+        "name": "Basil",
+        "quantity": 0.25,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Milk",
+        "quantity": 1.49,
+        "unit": "cup",
+        "allergen": "dairy",
+        "alternatives": [
+          "Almond milk",
+          "Oat milk"
+        ]
+      },
+      {
+        "name": "Coconut milk",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Soy milk"
+        ]
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3.81,
+        "unit": "cloves",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      }
+    ],
+    "instructions": [
+      "1. Prepare the beef and vegetables.",
+      "2. Cook beef as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "11",
+    "name": "Beef Burger",
+    "description": "Burger with beef and fresh veggies.",
+    "prepTime": 20,
+    "cookTime": 10,
+    "servings": 4,
+    "tags": [
+      "contains meat"
+    ],
+    "ingredients": [
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "cloves",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Butter",
+        "quantity": 1,
+        "unit": "tbsp",
+        "allergen": "dairy",
+        "alternatives": [
+          "Vegan butter"
+        ]
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "soy",
+        "alternatives": [
+          "Tamari",
+          "Coconut aminos"
+        ]
+      },
+      {
+        "name": "Black Beans",
+        "quantity": 1.06,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Kidney beans",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Basil",
+        "quantity": 0.25,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": []
+      }
+    ],
+    "instructions": [
+      "1. Prepare the beef and vegetables.",
+      "2. Cook beef as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "12",
+    "name": "Eggplant Curry",
+    "description": "Curry with eggplant and fresh veggies.",
+    "prepTime": 7,
+    "cookTime": 16,
+    "servings": 6,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Quinoa",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Brown rice",
+          "Couscous"
+        ]
+      },
+      {
+        "name": "Basil",
+        "quantity": 0.18,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Salmon Fillet",
+        "quantity": 1,
+        "unit": "lb",
+        "allergen": "fish",
+        "alternatives": [
+          "Tofu",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Egg",
+        "quantity": 2,
+        "unit": "large",
+        "allergen": "eggs",
+        "alternatives": [
+          "Flax egg"
+        ]
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3.1,
+        "unit": "cloves",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Flour",
+        "quantity": 1.48,
+        "unit": "cup",
+        "allergen": "gluten",
+        "alternatives": [
+          "Gluten-free flour"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the eggplant and vegetables.",
+      "2. Cook eggplant as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "13",
+    "name": "Mushrooms Wrap",
+    "description": "Wrap with mushrooms and fresh veggies.",
+    "prepTime": 8,
+    "cookTime": 42,
+    "servings": 6,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Shrimp",
+        "quantity": 1.32,
+        "unit": "lb",
+        "allergen": "shellfish",
+        "alternatives": [
+          "Mushrooms"
+        ]
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "soy",
+        "alternatives": [
+          "Tamari",
+          "Coconut aminos"
+        ]
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "cloves",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Flour",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "gluten",
+        "alternatives": [
+          "Gluten-free flour"
+        ]
+      },
+      {
+        "name": "Egg",
+        "quantity": 2,
+        "unit": "large",
+        "allergen": "eggs",
+        "alternatives": [
+          "Flax egg"
+        ]
+      },
+      {
+        "name": "Onion",
+        "quantity": 0.74,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      }
+    ],
+    "instructions": [
+      "1. Prepare the mushrooms and vegetables.",
+      "2. Cook mushrooms as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "14",
+    "name": "Black Beans Taco",
+    "description": "Taco with black beans and fresh veggies.",
+    "prepTime": 10,
+    "cookTime": 37,
+    "servings": 3,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Salmon Fillet",
+        "quantity": 0.89,
+        "unit": "lb",
+        "allergen": "fish",
+        "alternatives": [
+          "Tofu",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Coconut milk",
+        "quantity": 1.33,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Soy milk"
+        ]
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Basil",
+        "quantity": 0.25,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Brown rice",
+          "Couscous"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the black beans and vegetables.",
+      "2. Cook black beans as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "15",
+    "name": "Eggplant Burger",
+    "description": "Burger with eggplant and fresh veggies.",
+    "prepTime": 20,
+    "cookTime": 41,
+    "servings": 2,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Salmon Fillet",
+        "quantity": 1,
+        "unit": "lb",
+        "allergen": "fish",
+        "alternatives": [
+          "Tofu",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Basil",
+        "quantity": 0.25,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Onion",
+        "quantity": 0.96,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Chicken Breast",
+        "quantity": 0.99,
+        "unit": "lb",
+        "allergen": "none",
+        "alternatives": [
+          "Tofu",
+          "Tempeh"
+        ]
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": 1.19,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      }
+    ],
+    "instructions": [
+      "1. Prepare the eggplant and vegetables.",
+      "2. Cook eggplant as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "16",
+    "name": "Eggplant Skillet",
+    "description": "Skillet with eggplant and fresh veggies.",
+    "prepTime": 15,
+    "cookTime": 34,
+    "servings": 6,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Soy sauce",
+        "quantity": 2.73,
+        "unit": "tbsp",
+        "allergen": "soy",
+        "alternatives": [
+          "Tamari",
+          "Coconut aminos"
+        ]
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "cloves",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 0.82,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Brown rice",
+          "Couscous"
+        ]
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 2,
+        "unit": "cups",
+        "allergen": "none",
+        "alternatives": [
+          "Butternut squash"
+        ]
+      },
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "dairy",
+        "alternatives": [
+          "Almond milk",
+          "Oat milk"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the eggplant and vegetables.",
+      "2. Cook eggplant as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "17",
+    "name": "Sweet Potato Taco",
+    "description": "Taco with sweet potato and fresh veggies.",
+    "prepTime": 13,
+    "cookTime": 41,
+    "servings": 4,
+    "tags": [
+      "easy"
+    ],
+    "ingredients": [
+      {
+        "name": "Sweet Potato",
+        "quantity": 2.71,
+        "unit": "cups",
+        "allergen": "none",
+        "alternatives": [
+          "Butternut squash"
+        ]
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Brown rice",
+          "Couscous"
+        ]
+      },
+      {
+        "name": "Almonds",
+        "quantity": 0.5,
+        "unit": "cup",
+        "allergen": "nuts",
+        "alternatives": [
+          "Pumpkin seeds"
+        ]
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": 1.31,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Coconut milk",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Soy milk"
+        ]
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "none",
+        "alternatives": [
+          "Canola oil"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the sweet potato and vegetables.",
+      "2. Cook sweet potato as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "18",
+    "name": "Beef Skillet",
+    "description": "Skillet with beef and fresh veggies.",
+    "prepTime": 5,
+    "cookTime": 29,
+    "servings": 4,
+    "tags": [
+      "contains meat"
+    ],
+    "ingredients": [
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "soy",
+        "alternatives": [
+          "Tamari",
+          "Coconut aminos"
+        ]
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": 1.3,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Basil",
+        "quantity": 0.36,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "dairy",
+        "alternatives": [
+          "Almond milk",
+          "Oat milk"
+        ]
+      },
+      {
+        "name": "Butter",
+        "quantity": 1.01,
+        "unit": "tbsp",
+        "allergen": "dairy",
+        "alternatives": [
+          "Vegan butter"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the beef and vegetables.",
+      "2. Cook beef as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "19",
+    "name": "Pork Burger",
+    "description": "Burger with pork and fresh veggies.",
+    "prepTime": 10,
+    "cookTime": 17,
+    "servings": 6,
+    "tags": [
+      "contains meat"
+    ],
+    "ingredients": [
+      {
+        "name": "Soy sauce",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "soy",
+        "alternatives": [
+          "Tamari",
+          "Coconut aminos"
+        ]
+      },
+      {
+        "name": "Shrimp",
+        "quantity": 1,
+        "unit": "lb",
+        "allergen": "shellfish",
+        "alternatives": [
+          "Mushrooms"
+        ]
+      },
+      {
+        "name": "Chicken Breast",
+        "quantity": 0.81,
+        "unit": "lb",
+        "allergen": "none",
+        "alternatives": [
+          "Tofu",
+          "Tempeh"
+        ]
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Egg",
+        "quantity": 2,
+        "unit": "large",
+        "allergen": "eggs",
+        "alternatives": [
+          "Flax egg"
+        ]
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "cloves",
+        "allergen": "none",
+        "alternatives": []
+      }
+    ],
+    "instructions": [
+      "1. Prepare the pork and vegetables.",
+      "2. Cook pork as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "20",
+    "name": "Quinoa Taco",
+    "description": "Taco with quinoa and fresh veggies.",
+    "prepTime": 7,
+    "cookTime": 39,
+    "servings": 6,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Egg",
+        "quantity": 2,
+        "unit": "large",
+        "allergen": "eggs",
+        "alternatives": [
+          "Flax egg"
+        ]
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": 2.24,
+        "unit": "tbsp",
+        "allergen": "soy",
+        "alternatives": [
+          "Tamari",
+          "Coconut aminos"
+        ]
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "cloves",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Milk",
+        "quantity": 1.12,
+        "unit": "cup",
+        "allergen": "dairy",
+        "alternatives": [
+          "Almond milk",
+          "Oat milk"
+        ]
+      },
+      {
+        "name": "Butter",
+        "quantity": 0.89,
+        "unit": "tbsp",
+        "allergen": "dairy",
+        "alternatives": [
+          "Vegan butter"
+        ]
+      },
+      {
+        "name": "Chicken Breast",
+        "quantity": 1,
+        "unit": "lb",
+        "allergen": "none",
+        "alternatives": [
+          "Tofu",
+          "Tempeh"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the quinoa and vegetables.",
+      "2. Cook quinoa as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "21",
+    "name": "Chicken Burger",
+    "description": "Burger with chicken and fresh veggies.",
+    "prepTime": 16,
+    "cookTime": 10,
+    "servings": 6,
+    "tags": [
+      "contains meat"
+    ],
+    "ingredients": [
+      {
+        "name": "Garlic",
+        "quantity": 2.18,
+        "unit": "cloves",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "soy",
+        "alternatives": [
+          "Tamari",
+          "Coconut aminos"
+        ]
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "none",
+        "alternatives": [
+          "Canola oil"
+        ]
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Butter",
+        "quantity": 1.01,
+        "unit": "tbsp",
+        "allergen": "dairy",
+        "alternatives": [
+          "Vegan butter"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the chicken and vegetables.",
+      "2. Cook chicken as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "22",
+    "name": "Pumpkin Skillet",
+    "description": "Skillet with pumpkin and fresh veggies.",
+    "prepTime": 17,
+    "cookTime": 23,
+    "servings": 2,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Black Beans",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Kidney beans",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Coconut milk",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Soy milk"
+        ]
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Brown rice",
+          "Couscous"
+        ]
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "none",
+        "alternatives": [
+          "Canola oil"
+        ]
+      },
+      {
+        "name": "Butter",
+        "quantity": 1.29,
+        "unit": "tbsp",
+        "allergen": "dairy",
+        "alternatives": [
+          "Vegan butter"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the pumpkin and vegetables.",
+      "2. Cook pumpkin as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "23",
+    "name": "Black Beans Skillet",
+    "description": "Skillet with black beans and fresh veggies.",
+    "prepTime": 13,
+    "cookTime": 24,
+    "servings": 2,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Egg",
+        "quantity": 2.27,
+        "unit": "large",
+        "allergen": "eggs",
+        "alternatives": [
+          "Flax egg"
+        ]
+      },
+      {
+        "name": "Flour",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "gluten",
+        "alternatives": [
+          "Gluten-free flour"
+        ]
+      },
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "dairy",
+        "alternatives": [
+          "Almond milk",
+          "Oat milk"
+        ]
+      },
+      {
+        "name": "Salmon Fillet",
+        "quantity": 1,
+        "unit": "lb",
+        "allergen": "fish",
+        "alternatives": [
+          "Tofu",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Butter",
+        "quantity": 1.0,
+        "unit": "tbsp",
+        "allergen": "dairy",
+        "alternatives": [
+          "Vegan butter"
+        ]
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Brown rice",
+          "Couscous"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the black beans and vegetables.",
+      "2. Cook black beans as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "24",
+    "name": "Lentils Stew",
+    "description": "Stew with lentils and fresh veggies.",
+    "prepTime": 19,
+    "cookTime": 26,
+    "servings": 4,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Almonds",
+        "quantity": 0.38,
+        "unit": "cup",
+        "allergen": "nuts",
+        "alternatives": [
+          "Pumpkin seeds"
+        ]
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": 0.94,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Coconut milk",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Soy milk"
+        ]
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "soy",
+        "alternatives": [
+          "Tamari",
+          "Coconut aminos"
+        ]
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2.29,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      }
+    ],
+    "instructions": [
+      "1. Prepare the lentils and vegetables.",
+      "2. Cook lentils as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "25",
+    "name": "Mushrooms Curry",
+    "description": "Curry with mushrooms and fresh veggies.",
+    "prepTime": 8,
+    "cookTime": 38,
+    "servings": 6,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Black Beans",
+        "quantity": 1.14,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Kidney beans",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Almonds",
+        "quantity": 0.5,
+        "unit": "cup",
+        "allergen": "nuts",
+        "alternatives": [
+          "Pumpkin seeds"
+        ]
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Shrimp",
+        "quantity": 1,
+        "unit": "lb",
+        "allergen": "shellfish",
+        "alternatives": [
+          "Mushrooms"
+        ]
+      },
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "dairy",
+        "alternatives": [
+          "Almond milk",
+          "Oat milk"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the mushrooms and vegetables.",
+      "2. Cook mushrooms as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "26",
+    "name": "Pumpkin Stew",
+    "description": "Stew with pumpkin and fresh veggies.",
+    "prepTime": 18,
+    "cookTime": 17,
+    "servings": 6,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Coconut milk",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Soy milk"
+        ]
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": 0.72,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2.82,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 1.1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Brown rice",
+          "Couscous"
+        ]
+      },
+      {
+        "name": "Garlic",
+        "quantity": 4.06,
+        "unit": "cloves",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Egg",
+        "quantity": 2.34,
+        "unit": "large",
+        "allergen": "eggs",
+        "alternatives": [
+          "Flax egg"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the pumpkin and vegetables.",
+      "2. Cook pumpkin as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "27",
+    "name": "Tofu Taco",
+    "description": "Taco with tofu and fresh veggies.",
+    "prepTime": 9,
+    "cookTime": 20,
+    "servings": 6,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Soy sauce",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "soy",
+        "alternatives": [
+          "Tamari",
+          "Coconut aminos"
+        ]
+      },
+      {
+        "name": "Butter",
+        "quantity": 1,
+        "unit": "tbsp",
+        "allergen": "dairy",
+        "alternatives": [
+          "Vegan butter"
+        ]
+      },
+      {
+        "name": "Milk",
+        "quantity": 0.91,
+        "unit": "cup",
+        "allergen": "dairy",
+        "alternatives": [
+          "Almond milk",
+          "Oat milk"
+        ]
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "none",
+        "alternatives": [
+          "Canola oil"
+        ]
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "cloves",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Egg",
+        "quantity": 2,
+        "unit": "large",
+        "allergen": "eggs",
+        "alternatives": [
+          "Flax egg"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the tofu and vegetables.",
+      "2. Cook tofu as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "28",
+    "name": "Tofu Burger",
+    "description": "Burger with tofu and fresh veggies.",
+    "prepTime": 16,
+    "cookTime": 19,
+    "servings": 3,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Basil",
+        "quantity": 0.19,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2.68,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "dairy",
+        "alternatives": [
+          "Almond milk",
+          "Oat milk"
+        ]
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Butter",
+        "quantity": 1,
+        "unit": "tbsp",
+        "allergen": "dairy",
+        "alternatives": [
+          "Vegan butter"
+        ]
+      },
+      {
+        "name": "Garlic",
+        "quantity": 4.34,
+        "unit": "cloves",
+        "allergen": "none",
+        "alternatives": []
+      }
+    ],
+    "instructions": [
+      "1. Prepare the tofu and vegetables.",
+      "2. Cook tofu as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "29",
+    "name": "Pumpkin Skillet",
+    "description": "Skillet with pumpkin and fresh veggies.",
+    "prepTime": 18,
+    "cookTime": 10,
+    "servings": 6,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Olive oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "none",
+        "alternatives": [
+          "Canola oil"
+        ]
+      },
+      {
+        "name": "Chicken Breast",
+        "quantity": 1,
+        "unit": "lb",
+        "allergen": "none",
+        "alternatives": [
+          "Tofu",
+          "Tempeh"
+        ]
+      },
+      {
+        "name": "Black Beans",
+        "quantity": 1.27,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Kidney beans",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 1.35,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Brown rice",
+          "Couscous"
+        ]
+      },
+      {
+        "name": "Milk",
+        "quantity": 1.15,
+        "unit": "cup",
+        "allergen": "dairy",
+        "alternatives": [
+          "Almond milk",
+          "Oat milk"
+        ]
+      },
+      {
+        "name": "Almonds",
+        "quantity": 0.36,
+        "unit": "cup",
+        "allergen": "nuts",
+        "alternatives": [
+          "Pumpkin seeds"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the pumpkin and vegetables.",
+      "2. Cook pumpkin as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "30",
+    "name": "Tofu Curry",
+    "description": "Curry with tofu and fresh veggies.",
+    "prepTime": 15,
+    "cookTime": 35,
+    "servings": 3,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Almonds",
+        "quantity": 0.5,
+        "unit": "cup",
+        "allergen": "nuts",
+        "alternatives": [
+          "Pumpkin seeds"
+        ]
+      },
+      {
+        "name": "Chicken Breast",
+        "quantity": 0.83,
+        "unit": "lb",
+        "allergen": "none",
+        "alternatives": [
+          "Tofu",
+          "Tempeh"
+        ]
+      },
+      {
+        "name": "Egg",
+        "quantity": 2.24,
+        "unit": "large",
+        "allergen": "eggs",
+        "alternatives": [
+          "Flax egg"
+        ]
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 2.39,
+        "unit": "tbsp",
+        "allergen": "none",
+        "alternatives": [
+          "Canola oil"
+        ]
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Brown rice",
+          "Couscous"
+        ]
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      }
+    ],
+    "instructions": [
+      "1. Prepare the tofu and vegetables.",
+      "2. Cook tofu as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "31",
+    "name": "Lentils Wrap",
+    "description": "Wrap with lentils and fresh veggies.",
+    "prepTime": 18,
+    "cookTime": 26,
+    "servings": 4,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Chicken Breast",
+        "quantity": 0.83,
+        "unit": "lb",
+        "allergen": "none",
+        "alternatives": [
+          "Tofu",
+          "Tempeh"
+        ]
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 2.36,
+        "unit": "cups",
+        "allergen": "none",
+        "alternatives": [
+          "Butternut squash"
+        ]
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Salmon Fillet",
+        "quantity": 1,
+        "unit": "lb",
+        "allergen": "fish",
+        "alternatives": [
+          "Tofu",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Butter",
+        "quantity": 1,
+        "unit": "tbsp",
+        "allergen": "dairy",
+        "alternatives": [
+          "Vegan butter"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the lentils and vegetables.",
+      "2. Cook lentils as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "32",
+    "name": "Black Beans Curry",
+    "description": "Curry with black beans and fresh veggies.",
+    "prepTime": 12,
+    "cookTime": 29,
+    "servings": 4,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Soy sauce",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "soy",
+        "alternatives": [
+          "Tamari",
+          "Coconut aminos"
+        ]
+      },
+      {
+        "name": "Egg",
+        "quantity": 2,
+        "unit": "large",
+        "allergen": "eggs",
+        "alternatives": [
+          "Flax egg"
+        ]
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "none",
+        "alternatives": [
+          "Canola oil"
+        ]
+      },
+      {
+        "name": "Black Beans",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Kidney beans",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "dairy",
+        "alternatives": [
+          "Almond milk",
+          "Oat milk"
+        ]
+      },
+      {
+        "name": "Basil",
+        "quantity": 0.25,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": []
+      }
+    ],
+    "instructions": [
+      "1. Prepare the black beans and vegetables.",
+      "2. Cook black beans as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "33",
+    "name": "Eggplant Wrap",
+    "description": "Wrap with eggplant and fresh veggies.",
+    "prepTime": 6,
+    "cookTime": 45,
+    "servings": 4,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Shrimp",
+        "quantity": 1,
+        "unit": "lb",
+        "allergen": "shellfish",
+        "alternatives": [
+          "Mushrooms"
+        ]
+      },
+      {
+        "name": "Onion",
+        "quantity": 0.74,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "none",
+        "alternatives": [
+          "Canola oil"
+        ]
+      },
+      {
+        "name": "Egg",
+        "quantity": 2,
+        "unit": "large",
+        "allergen": "eggs",
+        "alternatives": [
+          "Flax egg"
+        ]
+      },
+      {
+        "name": "Butter",
+        "quantity": 1,
+        "unit": "tbsp",
+        "allergen": "dairy",
+        "alternatives": [
+          "Vegan butter"
+        ]
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": 1.14,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      }
+    ],
+    "instructions": [
+      "1. Prepare the eggplant and vegetables.",
+      "2. Cook eggplant as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "34",
+    "name": "Sweet Potato Stew",
+    "description": "Stew with sweet potato and fresh veggies.",
+    "prepTime": 15,
+    "cookTime": 23,
+    "servings": 2,
+    "tags": [
+      "easy"
+    ],
+    "ingredients": [
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Basil",
+        "quantity": 0.25,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": 0.88,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Almonds",
+        "quantity": 0.5,
+        "unit": "cup",
+        "allergen": "nuts",
+        "alternatives": [
+          "Pumpkin seeds"
+        ]
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "cloves",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      }
+    ],
+    "instructions": [
+      "1. Prepare the sweet potato and vegetables.",
+      "2. Cook sweet potato as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "35",
+    "name": "Quinoa Skillet",
+    "description": "Skillet with quinoa and fresh veggies.",
+    "prepTime": 18,
+    "cookTime": 43,
+    "servings": 4,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Coconut milk",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Soy milk"
+        ]
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 2.21,
+        "unit": "tbsp",
+        "allergen": "none",
+        "alternatives": [
+          "Canola oil"
+        ]
+      },
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "dairy",
+        "alternatives": [
+          "Almond milk",
+          "Oat milk"
+        ]
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 2,
+        "unit": "cups",
+        "allergen": "none",
+        "alternatives": [
+          "Butternut squash"
+        ]
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 1.19,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Brown rice",
+          "Couscous"
+        ]
+      },
+      {
+        "name": "Salmon Fillet",
+        "quantity": 1,
+        "unit": "lb",
+        "allergen": "fish",
+        "alternatives": [
+          "Tofu",
+          "Chickpeas"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the quinoa and vegetables.",
+      "2. Cook quinoa as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "36",
+    "name": "Lentils Skillet",
+    "description": "Skillet with lentils and fresh veggies.",
+    "prepTime": 10,
+    "cookTime": 43,
+    "servings": 6,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Butter",
+        "quantity": 1,
+        "unit": "tbsp",
+        "allergen": "dairy",
+        "alternatives": [
+          "Vegan butter"
+        ]
+      },
+      {
+        "name": "Black Beans",
+        "quantity": 1.18,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Kidney beans",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Almonds",
+        "quantity": 0.5,
+        "unit": "cup",
+        "allergen": "nuts",
+        "alternatives": [
+          "Pumpkin seeds"
+        ]
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 2.65,
+        "unit": "tbsp",
+        "allergen": "none",
+        "alternatives": [
+          "Canola oil"
+        ]
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Chicken Breast",
+        "quantity": 1,
+        "unit": "lb",
+        "allergen": "none",
+        "alternatives": [
+          "Tofu",
+          "Tempeh"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the lentils and vegetables.",
+      "2. Cook lentils as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "37",
+    "name": "Eggplant Burger",
+    "description": "Burger with eggplant and fresh veggies.",
+    "prepTime": 14,
+    "cookTime": 43,
+    "servings": 6,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Black Beans",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Kidney beans",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Tomato",
+        "quantity": 1.53,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 2,
+        "unit": "cups",
+        "allergen": "none",
+        "alternatives": [
+          "Butternut squash"
+        ]
+      },
+      {
+        "name": "Flour",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "gluten",
+        "alternatives": [
+          "Gluten-free flour"
+        ]
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Brown rice",
+          "Couscous"
+        ]
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      }
+    ],
+    "instructions": [
+      "1. Prepare the eggplant and vegetables.",
+      "2. Cook eggplant as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "38",
+    "name": "Quinoa Stew",
+    "description": "Stew with quinoa and fresh veggies.",
+    "prepTime": 5,
+    "cookTime": 31,
+    "servings": 3,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Black Beans",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Kidney beans",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Brown rice",
+          "Couscous"
+        ]
+      },
+      {
+        "name": "Shrimp",
+        "quantity": 1.08,
+        "unit": "lb",
+        "allergen": "shellfish",
+        "alternatives": [
+          "Mushrooms"
+        ]
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": 2.74,
+        "unit": "tbsp",
+        "allergen": "soy",
+        "alternatives": [
+          "Tamari",
+          "Coconut aminos"
+        ]
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 2.34,
+        "unit": "tbsp",
+        "allergen": "none",
+        "alternatives": [
+          "Canola oil"
+        ]
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 2,
+        "unit": "cups",
+        "allergen": "none",
+        "alternatives": [
+          "Butternut squash"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the quinoa and vegetables.",
+      "2. Cook quinoa as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "39",
+    "name": "Salmon Stew",
+    "description": "Stew with salmon and fresh veggies.",
+    "prepTime": 13,
+    "cookTime": 44,
+    "servings": 3,
+    "tags": [
+      "contains meat"
+    ],
+    "ingredients": [
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "soy",
+        "alternatives": [
+          "Tamari",
+          "Coconut aminos"
+        ]
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "none",
+        "alternatives": [
+          "Canola oil"
+        ]
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 0.98,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Brown rice",
+          "Couscous"
+        ]
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Black Beans",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Kidney beans",
+          "Chickpeas"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the salmon and vegetables.",
+      "2. Cook salmon as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "40",
+    "name": "Quinoa Curry",
+    "description": "Curry with quinoa and fresh veggies.",
+    "prepTime": 16,
+    "cookTime": 24,
+    "servings": 3,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Bell Pepper",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Onion",
+        "quantity": 1.35,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 1.4,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Brown rice",
+          "Couscous"
+        ]
+      },
+      {
+        "name": "Milk",
+        "quantity": 0.86,
+        "unit": "cup",
+        "allergen": "dairy",
+        "alternatives": [
+          "Almond milk",
+          "Oat milk"
+        ]
+      },
+      {
+        "name": "Black Beans",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Kidney beans",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Flour",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "gluten",
+        "alternatives": [
+          "Gluten-free flour"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the quinoa and vegetables.",
+      "2. Cook quinoa as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "41",
+    "name": "Eggplant Bowl",
+    "description": "Bowl with eggplant and fresh veggies.",
+    "prepTime": 15,
+    "cookTime": 19,
+    "servings": 3,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "cloves",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Black Beans",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Kidney beans",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Egg",
+        "quantity": 1.42,
+        "unit": "large",
+        "allergen": "eggs",
+        "alternatives": [
+          "Flax egg"
+        ]
+      },
+      {
+        "name": "Shrimp",
+        "quantity": 1,
+        "unit": "lb",
+        "allergen": "shellfish",
+        "alternatives": [
+          "Mushrooms"
+        ]
+      },
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "dairy",
+        "alternatives": [
+          "Almond milk",
+          "Oat milk"
+        ]
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "none",
+        "alternatives": [
+          "Canola oil"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the eggplant and vegetables.",
+      "2. Cook eggplant as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "42",
+    "name": "Quinoa Skillet",
+    "description": "Skillet with quinoa and fresh veggies.",
+    "prepTime": 7,
+    "cookTime": 40,
+    "servings": 6,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Sweet Potato",
+        "quantity": 2,
+        "unit": "cups",
+        "allergen": "none",
+        "alternatives": [
+          "Butternut squash"
+        ]
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": 2.22,
+        "unit": "tbsp",
+        "allergen": "soy",
+        "alternatives": [
+          "Tamari",
+          "Coconut aminos"
+        ]
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 2.5,
+        "unit": "tbsp",
+        "allergen": "none",
+        "alternatives": [
+          "Canola oil"
+        ]
+      },
+      {
+        "name": "Basil",
+        "quantity": 0.25,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Butter",
+        "quantity": 1.22,
+        "unit": "tbsp",
+        "allergen": "dairy",
+        "alternatives": [
+          "Vegan butter"
+        ]
+      },
+      {
+        "name": "Black Beans",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Kidney beans",
+          "Chickpeas"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the quinoa and vegetables.",
+      "2. Cook quinoa as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "43",
+    "name": "Black Beans Burger",
+    "description": "Burger with black beans and fresh veggies.",
+    "prepTime": 17,
+    "cookTime": 35,
+    "servings": 6,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Quinoa",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Brown rice",
+          "Couscous"
+        ]
+      },
+      {
+        "name": "Coconut milk",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Soy milk"
+        ]
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "cloves",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Salmon Fillet",
+        "quantity": 0.82,
+        "unit": "lb",
+        "allergen": "fish",
+        "alternatives": [
+          "Tofu",
+          "Chickpeas"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the black beans and vegetables.",
+      "2. Cook black beans as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "44",
+    "name": "Eggplant Burger",
+    "description": "Burger with eggplant and fresh veggies.",
+    "prepTime": 5,
+    "cookTime": 45,
+    "servings": 6,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Butter",
+        "quantity": 1.45,
+        "unit": "tbsp",
+        "allergen": "dairy",
+        "alternatives": [
+          "Vegan butter"
+        ]
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "soy",
+        "alternatives": [
+          "Tamari",
+          "Coconut aminos"
+        ]
+      },
+      {
+        "name": "Flour",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "gluten",
+        "alternatives": [
+          "Gluten-free flour"
+        ]
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 2,
+        "unit": "cups",
+        "allergen": "none",
+        "alternatives": [
+          "Butternut squash"
+        ]
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "none",
+        "alternatives": [
+          "Canola oil"
+        ]
+      },
+      {
+        "name": "Basil",
+        "quantity": 0.23,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": []
+      }
+    ],
+    "instructions": [
+      "1. Prepare the eggplant and vegetables.",
+      "2. Cook eggplant as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "45",
+    "name": "Lentils Skillet",
+    "description": "Skillet with lentils and fresh veggies.",
+    "prepTime": 8,
+    "cookTime": 24,
+    "servings": 6,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "cloves",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Shrimp",
+        "quantity": 1,
+        "unit": "lb",
+        "allergen": "shellfish",
+        "alternatives": [
+          "Mushrooms"
+        ]
+      },
+      {
+        "name": "Onion",
+        "quantity": 0.91,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Basil",
+        "quantity": 0.34,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": []
+      }
+    ],
+    "instructions": [
+      "1. Prepare the lentils and vegetables.",
+      "2. Cook lentils as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "46",
+    "name": "Sweet Potato Wrap",
+    "description": "Wrap with sweet potato and fresh veggies.",
+    "prepTime": 5,
+    "cookTime": 16,
+    "servings": 4,
+    "tags": [
+      "easy"
+    ],
+    "ingredients": [
+      {
+        "name": "Coconut milk",
+        "quantity": 1.03,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Soy milk"
+        ]
+      },
+      {
+        "name": "Chicken Breast",
+        "quantity": 0.8,
+        "unit": "lb",
+        "allergen": "none",
+        "alternatives": [
+          "Tofu",
+          "Tempeh"
+        ]
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Brown rice",
+          "Couscous"
+        ]
+      },
+      {
+        "name": "Black Beans",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Kidney beans",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "dairy",
+        "alternatives": [
+          "Almond milk",
+          "Oat milk"
+        ]
+      },
+      {
+        "name": "Basil",
+        "quantity": 0.25,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": []
+      }
+    ],
+    "instructions": [
+      "1. Prepare the sweet potato and vegetables.",
+      "2. Cook sweet potato as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "47",
+    "name": "Quinoa Curry",
+    "description": "Curry with quinoa and fresh veggies.",
+    "prepTime": 9,
+    "cookTime": 17,
+    "servings": 6,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Quinoa",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Brown rice",
+          "Couscous"
+        ]
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "allergen": "none",
+        "alternatives": [
+          "Canola oil"
+        ]
+      },
+      {
+        "name": "Milk",
+        "quantity": 0.85,
+        "unit": "cup",
+        "allergen": "dairy",
+        "alternatives": [
+          "Almond milk",
+          "Oat milk"
+        ]
+      },
+      {
+        "name": "Egg",
+        "quantity": 1.64,
+        "unit": "large",
+        "allergen": "eggs",
+        "alternatives": [
+          "Flax egg"
+        ]
+      },
+      {
+        "name": "Flour",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "gluten",
+        "alternatives": [
+          "Gluten-free flour"
+        ]
+      },
+      {
+        "name": "Almonds",
+        "quantity": 0.5,
+        "unit": "cup",
+        "allergen": "nuts",
+        "alternatives": [
+          "Pumpkin seeds"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the quinoa and vegetables.",
+      "2. Cook quinoa as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "48",
+    "name": "Tofu Skillet",
+    "description": "Skillet with tofu and fresh veggies.",
+    "prepTime": 14,
+    "cookTime": 26,
+    "servings": 3,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "dairy",
+        "alternatives": [
+          "Almond milk",
+          "Oat milk"
+        ]
+      },
+      {
+        "name": "Salmon Fillet",
+        "quantity": 1,
+        "unit": "lb",
+        "allergen": "fish",
+        "alternatives": [
+          "Tofu",
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Shrimp",
+        "quantity": 0.88,
+        "unit": "lb",
+        "allergen": "shellfish",
+        "alternatives": [
+          "Mushrooms"
+        ]
+      },
+      {
+        "name": "Basil",
+        "quantity": 0.2,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Chicken Breast",
+        "quantity": 1.08,
+        "unit": "lb",
+        "allergen": "none",
+        "alternatives": [
+          "Tofu",
+          "Tempeh"
+        ]
+      },
+      {
+        "name": "Butter",
+        "quantity": 1.46,
+        "unit": "tbsp",
+        "allergen": "dairy",
+        "alternatives": [
+          "Vegan butter"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the tofu and vegetables.",
+      "2. Cook tofu as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "49",
+    "name": "Mushrooms Bowl",
+    "description": "Bowl with mushrooms and fresh veggies.",
+    "prepTime": 10,
+    "cookTime": 42,
+    "servings": 4,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "Olive oil",
+        "quantity": 2.15,
+        "unit": "tbsp",
+        "allergen": "none",
+        "alternatives": [
+          "Canola oil"
+        ]
+      },
+      {
+        "name": "Flour",
+        "quantity": 1.06,
+        "unit": "cup",
+        "allergen": "gluten",
+        "alternatives": [
+          "Gluten-free flour"
+        ]
+      },
+      {
+        "name": "Egg",
+        "quantity": 2.97,
+        "unit": "large",
+        "allergen": "eggs",
+        "alternatives": [
+          "Flax egg"
+        ]
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3.42,
+        "unit": "cloves",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Milk",
+        "quantity": 1.24,
+        "unit": "cup",
+        "allergen": "dairy",
+        "alternatives": [
+          "Almond milk",
+          "Oat milk"
+        ]
+      },
+      {
+        "name": "Black Beans",
+        "quantity": 0.7,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Kidney beans",
+          "Chickpeas"
+        ]
+      }
+    ],
+    "instructions": [
+      "1. Prepare the mushrooms and vegetables.",
+      "2. Cook mushrooms as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  },
+  {
+    "id": "50",
+    "name": "Beef Stew",
+    "description": "Stew with beef and fresh veggies.",
+    "prepTime": 20,
+    "cookTime": 13,
+    "servings": 4,
+    "tags": [
+      "contains meat"
+    ],
+    "ingredients": [
+      {
+        "name": "Basil",
+        "quantity": 0.25,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Butter",
+        "quantity": 1,
+        "unit": "tbsp",
+        "allergen": "dairy",
+        "alternatives": [
+          "Vegan butter"
+        ]
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 2,
+        "unit": "cups",
+        "allergen": "none",
+        "alternatives": [
+          "Butternut squash"
+        ]
+      },
+      {
+        "name": "Coconut milk",
+        "quantity": 1,
+        "unit": "cup",
+        "allergen": "none",
+        "alternatives": [
+          "Soy milk"
+        ]
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": 1,
+        "unit": "medium",
+        "allergen": "none",
+        "alternatives": []
+      }
+    ],
+    "instructions": [
+      "1. Prepare the beef and vegetables.",
+      "2. Cook beef as directed.",
+      "3. Add seasoning and mix thoroughly.",
+      "4. Serve warm and enjoy."
+    ]
+  }
+]

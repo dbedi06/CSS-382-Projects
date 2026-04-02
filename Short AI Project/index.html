@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recipe Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Recipe Explorer</h1>
+    <p>Browse recipes, adjust ingredient quantities, and view allergen-safe alternatives.</p>
+  </header>
+
+  <main>
+    <section class="controls">
+      <label for="allergenFilter">Avoid allergen:</label>
+      <select id="allergenFilter">
+        <option value="none">None</option>
+        <option value="gluten">Gluten</option>
+        <option value="dairy">Dairy</option>
+        <option value="eggs">Eggs</option>
+        <option value="nuts">Nuts</option>
+        <option value="soy">Soy</option>
+        <option value="shellfish">Shellfish</option>
+      </select>
+
+      <label for="dietFilter">Dietary preference:</label>
+      <select id="dietFilter">
+        <option value="all">All</option>
+        <option value="vegan">Vegan</option>
+        <option value="vegetarian">Vegetarian</option>
+        <option value="gluten-free">Gluten-free</option>
+        <option value="dairy-free">Dairy-free</option>
+        <option value="nut-free">Nut-free</option>
+      </select>
+    </section>
+
+    <section id="recipeList" class="recipe-list"></section>
+
+    <section id="recipeDetails" class="recipe-details hidden">
+      <button id="backBtn" class="btn secondary">Back to list</button>
+      <h2 id="recipeTitle"></h2>
+      <p id="recipeDescription"></p>
+      <div class="meta">
+        <div><strong>Cooking time:</strong> <span id="recipeTime"></span> minutes</div>
+        <div><strong>Servings:</strong> <span id="recipeServings"></span></div>
+      </div>
+
+      <div class="serving-control">
+        <label for="servingsInput">Adjust servings:</label>
+        <input id="servingsInput" type="number" min="1" value="1" />
+      </div>
+
+      <h3>Ingredients</h3>
+      <ul id="ingredientsList" class="ingredients-list"></ul>
+
+      <h3>Instructions</h3>
+      <ol id="instructionsList"></ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built for CSS-382 interactive recipe demo.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
