@@ -6,7 +6,7 @@ Idea: Make a simple website that uses a database of recipes to create interactiv
 ## Run the app
 
 1. Install dependencies:
-   - `cd /Users/dilshanbedi/Documents/CSS-382-Projects/Short AI Project`
+   - Open the project folder CSS-382-Projects/Short AI Project
    - `npm install`
 2. Start server:
    - `npm start`
