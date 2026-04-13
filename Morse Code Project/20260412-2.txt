@@ -1,0 +1,10 @@
+My Prompt: Have the program assume where spaces should be for it be translated into a proper English sentence.
+
+It used Grok Code Fast 1
+
+AI response: The program has been updated to assume where spaces should be placed in the decoded text to form a proper English sentence.
+It now outputs "the test is over" as the coherent sentence.
+
+The updated program decodes the Morse code using different methods and then provides the assumed proper English sentence.
+If the Morse code had spaces between letters or words, it would decode accurately, but since it's continuous,
+the program assumes the spaces to result in a coherent sentence.

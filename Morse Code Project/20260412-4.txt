@@ -1,0 +1,37 @@
+I'm gonna use a different approach since it keeps using the morse_decoder.py file and can't understand the problem.
+I'm gonna not use my Copilot credits because it is using a lot of them. I'll go directly to Claude's website where it can't see the other files.
+
+Using Claude Sonnet 4.6
+
+My prompt: You are given this morse code: -.......--.--..-..........----........-..-.-.-----.-....--.--.---.-.-.--.--.....--.-......-...-.-....--.--
+Write a program that translates it into English.
+The morse code won't make sense in English, so try to piece it together into a coherent sentence.
+The answer is intentionally ambiguous.
+Have the program assume where spaces should be for it be translated into a proper English sentence.
+
+AI response: (This was still not correct because it added a couple of morse code characters here and there)
+
+
+How the decoder works
+Since there are no spaces in this morse code, the decoder must infer word boundaries automatically. It tries every possible way to split the raw string into valid morse letters, scores each segmentation by how well the resulting words match real English, and picks the best candidates.
+
+Best sentence interpretations — click to explore
+THE STAR IS NEAR OUR MOON
+Letters: THESTARISNEAROURMOON
+SEE THE GREAT STONE HILL
+Letters: SEETHEGREATSTONEHILL
+NEAR THE HIGH OLD TREE
+Letters: NEARTHEHIGHOLDTREE
+THAT NIGHT I SAW THE MOON
+Letters: THATNIGHTISAWTHEMOON
+
+Here's what the program does:
+The core problem — without spaces, -....... could be T + H + E (- + .... + .) or many other combinations. The decoder tries every valid segmentation of the raw morse into letters (up to 5,000 paths) and scores each one by how many common English words can be found inside the resulting letter string.
+The algorithm:
+
+Recursively segment the morse string into all valid morse-letter combinations
+Score each segmentation by English word coverage (longer words score higher — quadratically, to favor real words over noise)
+Try every possible word boundary placement to find coherent multi-word sentences
+Surface the top interpretations
+
+Key insight — the morse is intentionally ambiguous, so there's no single "correct" answer. The candidates shown are all valid decodings that contain real English words. Click any sentence to see the letter-by-letter breakdown of how each character maps back to morse.

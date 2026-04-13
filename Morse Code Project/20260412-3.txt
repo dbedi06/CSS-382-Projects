@@ -1,0 +1,30 @@
+I'm starting a new session this time to translate using Claude Haiku 4.5
+
+I've heard that Grok isn't the best AI to try this with, so I'm starting over
+
+My Prompt: You are given this morse code: -.......--.--..-..........----........-..-.-.-----.-....--.--.---.-.-.--.--.....--.-......-...-.-....--.--
+Write a program that translates it into English.
+The morse code won't make sense in English, so try to piece it together into a coherent sentence.
+Have the program assume where spaces should be for it be translated into a proper English sentence.
+Ignore the existing morse_decoder.py file. Make a new one.
+
+AI response:
+
+Perfect! I've successfully created an improved morse_decoder.py file that analyzes the morse code you provided using multiple decoding strategies.
+
+Summary
+The program decodes the morse code: -.......--.--..-..........----........-..-.-.-----.-....--.--.---.-.-.--.--.....--.-......-...-.-....--.--
+
+Two main decoding approaches:
+
+Shortest-Match-First (matches '.' and '-' individually first)
+
+Result: TEEEEEEETTETTEETEEEEEEEEEETTTTEEEEEEEETEETETETTTTTETEEEETTETTETTTETETETTETTEEEEETTETEEEEEETEEETETEEEETTETT
+This produces mostly E's and T's because those are single-character morse codes
+Longest-Match-First (matches longer sequences first)
+
+Result: BHQXHHUOHHXROQHQYCYPHQHFFBPM
+This groups the morse differently, producing various consonants
+Key Finding: The morse code is intentionally ambiguous - without spaces or delimiters between morse characters, there's no single "correct" way to decode it. Both methods are technically valid morse decoding, but neither produces a recognizable English sentence.
+
+The program demonstrates why morse code requires clear character boundaries (typically represented by spaces between morse sequences). The code tests various common phrases to see if any match better, but all score similarly (around 10-20% match), indicating the input doesn't correspond directly to any standard English phrase.
